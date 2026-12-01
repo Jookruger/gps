@@ -119,7 +119,7 @@
   fetch(API_URL + '?accion=config&u=' + encodeURIComponent(CODIGO))
     .then(function (r) { return r.json(); })
     .then(iniciar)
-    .catch(function () { iniciar({ codigo: '', programa: 'Convenio INDAP–GORE Los Ríos', objetivo: 15, maxSeg: 25, agencias: [] }); });
+    .catch(function () { iniciar({ codigo: '', programa: 'Convenio INDAP–GORE Los Ríos', objetivo: 15, maxSeg: 25, agencias: [], telDR: '+56 64 261 4529' }); });
 
   function iniciar(CFG) {
 
